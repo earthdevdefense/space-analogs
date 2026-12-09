@@ -8,7 +8,7 @@ agrupado por tipo. Cada item diz o efeito prático e se tem solução.
 - **É similaridade física**, medida em 4 grupos (relevo, cobertura, temperatura, geologia). **Não é** avaliação
   de habitabilidade, logística, custo, acesso, segurança ou legislação, que pesam muito na escolha real de um
   análogo.
-- **O score é relativo** a este conjunto de 42 locais terrestres e 12 alvos: mudar os locais muda os números.
+- **O score é relativo** a este conjunto de 43 locais terrestres e 12 alvos: mudar os locais muda os números.
   Score 50 = par típico deste conjunto; não é uma probabilidade.
 - **Nenhum local terrestre reproduz a Lua.** As temperaturas do polo sul lunar (média de 107–140 K) não existem na
   Terra, e a geologia de impacto/terras altas também não. Para a Lua, o ranking aponta os locais "menos

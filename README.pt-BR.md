@@ -3,7 +3,7 @@
 NASA Space Apps Challenge 2026, desafio *Identify Earth Locations that Analog the Permanent Moon Base Locations
 and Mars*.
 
-O projeto mede, com dados públicos da NASA, ESA e USGS, como é o terreno de 42 locais da Terra e de 12 locais
+O projeto mede, com dados públicos da NASA, ESA e USGS, como é o terreno de 43 locais da Terra e de 12 locais
 de interesse na Lua (regiões candidatas do programa Artemis no polo sul) e em Marte (locais de pouso), e
 responde: **quais lugares da Terra mais se parecem com cada alvo, e em quê?**
 
